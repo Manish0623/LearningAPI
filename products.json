@@ -1,0 +1,72 @@
+[
+  {
+    "name": "iPhone 15 Pro",
+    "price": 1299,
+    "featured": true,
+    "rating": 4.9,
+    "company": "apple "
+  },
+  {
+    "name": "iPhone 14",
+    "price": 999,
+    "featured": false,
+    "rating": 4.8,
+    "company": "apple "
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 1199,
+    "featured": true,
+    "rating": 4.7,
+    "company": "Samsung"
+  },
+  {
+    "name": "Samsung Galaxy Z Fold 5",
+    "price": 1799,
+    "featured": false,
+    "rating": 4.6,
+    "company": "Samsung"
+  },
+  {
+    "name": "Google Pixel 8 Pro",
+    "price": 1099,
+    "featured": true,
+    "rating": 4.8,
+    "company": "GooglePixel"
+  },
+  {
+    "name": "Google Pixel 7a",
+    "price": 499,
+    "featured": false,
+    "rating": 4.5,
+    "company": "GooglePixel"
+  },
+  {
+    "name": "OnePlus 12",
+    "price": 899,
+    "featured": true,
+    "rating": 4.7,
+    "company": "Oneplus"
+  },
+  {
+    "name": "OnePlus Nord 3",
+    "price": 499,
+    "featured": false,
+    "rating": 4.4,
+    "company": "Oneplus"
+  },
+  {
+    "name": "Samsung Galaxy A54",
+    "price": 399,
+    "featured": true,
+    "rating": 4.3,
+    "company": "Samsung"
+  },
+  {
+    "name": "iPhone SE (3rd Gen)",
+    "price": 429,
+    "featured": false,
+    "rating": 4.2,
+    "company": "apple "
+  }
+]
